@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>매일 수학 · 중2-2 ~ 중3</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+  <link rel="stylesheet" href="styles.css" />
+  <!-- MathJax: 수식 렌더링 -->
+  <script>
+    window.MathJax = {
+      tex: { inlineMath: [['$', '$'], ['\\(', '\\)']] },
+      svg: { fontCache: 'global' },
+      startup: { typeset: false }
+    };
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" async></script>
+</head>
+<body>
+  <header class="app-header">
+    <div class="brand">
+      <span class="logo">📐</span>
+      <div>
+        <h1>매일 수학</h1>
+        <p class="sub">중2-2 → 중3 · 방학 하루 한 걸음</p>
+      </div>
+    </div>
+    <div class="header-actions">
+      <button id="statsBtn" class="icon-btn" aria-label="학습 현황 보기">📊 학습 현황</button>
+      <button id="menuBtn" class="icon-btn" aria-label="학습 목록 열기">☰ 목록</button>
+    </div>
+  </header>
+
+  <!-- 사이드 학습 목록 -->
+  <aside id="sidebar" class="sidebar" aria-hidden="true">
+    <div class="sidebar-head">
+      <strong>학습 진도</strong>
+      <button id="closeSidebar" class="icon-btn" aria-label="닫기">✕</button>
+    </div>
+    <div id="progressSummary" class="progress-summary"></div>
+    <nav id="dayList" class="day-list"></nav>
+  </aside>
+  <div id="overlay" class="overlay" hidden></div>
+
+  <main id="app" class="app-main">
+    <!-- app.js가 이곳을 채웁니다 -->
+  </main>
+
+  <footer class="app-footer">
+    <span>스스로 풀고, 손으로 그리고, 답을 확인하세요.</span>
+  </footer>
+
+  <script src="curriculum.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
